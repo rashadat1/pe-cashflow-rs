@@ -1,5 +1,5 @@
 mod models;
 mod types;
-fn main() {
-    println!("Hello, world!");
-}
+
+pub use models::takahashi_alexander::simulate;
+pub use types::{CashFlow, FundParams};
