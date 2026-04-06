@@ -1,4 +1,4 @@
-use pecunia::{FundParams, simulate};
+use pecunia::{FundParams, simulate_takahashi_alexander};
 
 fn main() {
     let fund_params = FundParams {
@@ -12,7 +12,7 @@ fn main() {
         growth_rate: 0.13,
     };
 
-    let flows = simulate(fund_params);
+    let flows = simulate_takahashi_alexander(fund_params);
     println!(
         "{:>4} {:>15} {:>15} {:>15}",
         "Year", "Contribution", "Distribution", "NAV"

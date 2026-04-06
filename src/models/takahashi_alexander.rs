@@ -1,6 +1,6 @@
 use crate::types::{CashFlow, FundParams};
 
-pub fn simulate(fund_params: FundParams) -> Vec<CashFlow> {
+pub fn simulate_takahashi_alexander(fund_params: FundParams) -> Vec<CashFlow> {
     let mut res: Vec<CashFlow> = Vec::new();
     let mut paid_in_capital: f64 = 0.0;
     res.push(CashFlow {
